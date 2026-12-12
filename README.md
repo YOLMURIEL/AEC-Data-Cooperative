@@ -51,6 +51,7 @@ GitHub is for public documentation, schemas, synthetic examples and project deve
 - [Participation rules](CONTRIBUTING.md)
 
 ### First research question
+AEC Data Cooperative — Research project (2026). Author and founder: Yolanda Muriel. © All rights reserved.
 
 **Can independent AEC professionals create more useful sector knowledge by pooling carefully selected information under rules they collectively control?**
 
